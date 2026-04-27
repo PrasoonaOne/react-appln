@@ -6,7 +6,7 @@ const App = ()=>{
   const [res,setRes] = useState("");
 
   const make_api_call = async ()=>{
-    const {data} = await axios.get("http://34.206.76.212:9999/");
+    const {data} = await axios.get("/api/");
     setRes(data);
   }
 
